@@ -1,6 +1,6 @@
 # i2i-Academy-NLP-1
 
-# Theorical
+# Theoretical
 
 
 1- What is Natural Language Processing (NLP), and why is analyzing text considered more
